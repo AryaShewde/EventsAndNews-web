@@ -1,98 +1,21 @@
-.write{
-    padding-top: 50px;
-}
-.writeImg{
-    margin-left: 150px;
-    width: 70vw;
-    height: 250px;
-    border-radius: 10px;
-    object-fit: cover;
+.quill-wrapper .ql-container {
+    font-size: 14px;
+    font-family: inherit;
+    min-height: 200px;
+    border-color: #e7e5e4;
 }
 
-.writeForm{
-    position: relative;
-    margin-bottom: 40px;
+.dark .quill-wrapper .ql-container {
+    border-color: #292524;
+    color: #f5f5f4;
 }
-.writeFormGroup{
-    margin-left: 150px;
-    display: flex;
-    gap: 5px;
-    align-items: center;
+
+.dark .quill-wrapper .ql-toolbar {
+    background-color: #292524;
+    border-color: #292524;
 }
-.writeIcon{
-    width: 25px;
-    height: 25px;
-    border-radius: 50%;
-    box-shadow: 0px 0px 5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    color: gray;
-    cursor: pointer;
-}
-.writeInput{
-    font-size: 20px;
-    border: none;
-    padding: 20px;
-    width: 70vw;
-    border-radius: 3px;
-}
-.writeInput:focus{
-    outline: none;
-}
-.writeText{
-    font-size: 20px;
-}
-.writeSubmit{
-    position: absolute;
-    top: 20px;
-    right: 50px;
-    color: white;
-    background-color: teal;
-    padding: 10px;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    font-size: 16px;
-}
-.ql-toolbar.ql-snow{
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    box-sizing: border-box;
-    font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
-    padding: 8px;
-    border-bottom: 1px solid #c2c2c2;
-}
-.ql-toolbar.ql-snow + .ql-container.ql-snow{
-    border-top: 0px;
-    border-left: 3px solid #0000006e;
-    height: 200px;
-}
-.titlestyle{
-    border-radius: 0;
-    padding: 5px 10px;
-    border-left: 3px solid #919191;
-    margin-left: 13px;
-}
-@media screen and (max-width: 700px) {
-    .writeFormGroup{
-        margin: 30px;
-        justify-content: center;
-    }
-    .writeSubmit{
-        top: auto;
-        right: auto;
-        display: flex;
-        margin: auto;
-        position: relative;
-    }
-    .writeImg{
-        margin: auto;
-        width: 85vw;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: auto;
-    }
+
+.dark .quill-wrapper .ql-editor {
+    background-color: #1c1917;
+    color: #f5f5f4;
 }

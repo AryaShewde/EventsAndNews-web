@@ -19,7 +19,7 @@ const Reducer = (state, action) => {
             };
         case "UPDATE_START":
             return {
-                user: null,
+                ...state,
                 isFetching: true,
                 error: false,
             };

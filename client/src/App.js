@@ -5,16 +5,26 @@ import Login from './pages/login/Login.jsx';
 import Save from './pages/save/Save.jsx';
 import Write from './pages/write/Write.jsx';
 import Settings from './pages/settings/Settings.jsx';
-import Single from './pages/single/Single.jsx';
+import Single from './pages/single/SinglePost.jsx';
 import {
   BrowserRouter as Router,
   Route,
   Routes,
 } from "react-router-dom";
 import { useContext, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { Context } from './context/Context.js';
 import About from './pages/about/About.jsx';
 import { ContactUs } from './components/contact/Contact.jsx';
+
+// Scroll-to-top on every route change — must be inside <Router>
+function ScrollToTop() {
+  const location = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
+  return null;
+}
 
 function App() {
   const { user } = useContext(Context);
@@ -42,6 +52,7 @@ function App() {
   return (
     <>
       <Router>
+        <ScrollToTop />
         <TopBar />
         <Routes>
           <Route exact path="/" element={<Home />} />

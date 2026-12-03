@@ -10,6 +10,9 @@
   "dependencies": {
     "@emailjs/browser": "^3.11.0",
     "axios": "^1.5.1",
+    "dompurify": "^3.5.1",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
     "quill": "^2.0.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -24,7 +27,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "tailwind:watch": "node node_modules/@tailwindcss/cli/dist/index.mjs -i src/tailwind-input.css -o src/tailwind.css --watch=always --poll=2000",
+    "tailwind:build": "node node_modules/@tailwindcss/cli/dist/index.mjs -i src/tailwind-input.css -o src/tailwind.css --minify"
   },
   "eslintConfig": {
     "extends": [
@@ -45,10 +50,12 @@
     ]
   },
   "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
     "@testing-library/jest-dom": "^6.8.0",
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^14.6.1",
     "jest": "^27.5.1",
-    "jest-environment-jsdom": "^30.1.2"
+    "jest-environment-jsdom": "^30.1.2",
+    "tailwindcss": "^4.3.3"
   }
 }
