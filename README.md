@@ -37,7 +37,7 @@ The platform brings together content discovery and community interaction through
 
 ### Homepage
 
-![Newsvent Homepage]((https://github.com/user-attachments/assets/31f4a6ff-8645-477c-8122-d31255846634))
+![Newsvent Homepage](https://github.com/user-attachments/assets/31f4a6ff-8645-477c-8122-d31255846634)
 
 *Explore the latest articles and discover content from the community.*
 
