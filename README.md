@@ -37,7 +37,7 @@ The platform brings together content discovery and community interaction through
 
 ### Homepage
 
-![Newsvent Homepage](YOUR_HOMEPAGE_SCREENSHOT_URL)
+![Newsvent Homepage]((https://github.com/user-attachments/assets/31f4a6ff-8645-477c-8122-d31255846634))
 
 *Explore the latest articles and discover content from the community.*
 
@@ -66,31 +66,31 @@ The platform brings together content discovery and community interaction through
 
 <!-- Add a screenshot showing the article feed, cards, search and sorting controls. -->
 
-![Explore Articles](YOUR_ARTICLE_FEED_SCREENSHOT_URL)
+![Explore Articles](https://github.com/user-attachments/assets/3afe41d0-e45b-483e-9393-1092d2c93a54)
 
 ### 2. Read an Article
 
 <!-- Add a screenshot of an individual article page with its content and engagement options. -->
 
-![Article Details](YOUR_ARTICLE_DETAILS_SCREENSHOT_URL)
+![Article Details](https://github.com/user-attachments/assets/0940f3f4-a302-4ab7-86a2-b616f129ff25)
 
 ### 3. Create and Publish
 
 <!-- Add a screenshot of the article creation page and rich-text editor. -->
 
-![Article Editor](YOUR_ARTICLE_EDITOR_SCREENSHOT_URL)
+![Article Editor](https://github.com/user-attachments/assets/edf99391-e00e-44e1-b40b-73898596673e)
 
 ### 4. User Profile
 
 <!-- Add a screenshot showing the user profile, bio and published articles. -->
 
-![User Profile](YOUR_USER_PROFILE_SCREENSHOT_URL)
+![User Profile](https://github.com/user-attachments/assets/e830af16-5d1f-4a60-a176-31a8a955862f)
 
 ### 5. Saved Articles
 
 <!-- Add a screenshot of the bookmarks/saved articles page. -->
 
-![Saved Articles](YOUR_SAVED_ARTICLES_SCREENSHOT_URL)
+![Saved Articles](https://github.com/user-attachments/assets/be04a92f-3091-47c6-a22c-56b9250d6d70)
 
 ## 🛠️ Tech Stack
 
