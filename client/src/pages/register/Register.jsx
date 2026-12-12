@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import axios from 'axios'
+import "./register.css";
 
 const Register = () => {
     const [username, setUsername] = useState("")
